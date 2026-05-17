@@ -1,1 +1,30 @@
-
+{
+  "name": "JuneY520图标库",
+  "description": "JuneY520私人图标订阅",
+  "icons": [
+    {
+      "name": "108x108bb",
+      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/108x108bb.png"
+    },
+    {
+      "name": "PingMe",
+      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/PingMe.png"
+    },
+    {
+      "name": "Wetalk",
+      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/Wetalk.png"
+    },
+    {
+      "name": "duleosi",
+      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/duleosi.png"
+    },
+    {
+      "name": "ikun",
+      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/ikun.png"
+    },
+    {
+      "name": "途虎养车",
+      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/途虎养车.png"
+    }
+  ]
+}
