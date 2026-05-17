@@ -24,22 +24,28 @@ jobs:
           echo '  "description": "JuneY520图标订阅",' >> icons.json
           echo '  "icons": [' >> icons.json
 
-          first=true
+          # 固定第一个图标
+          echo '    {' >> icons.json
+          echo '      "name": "ikun",' >> icons.json
+          echo '      "url": "https://raw.githubusercontent.com/${{ github.repository }}/main/img/ikun.png"' >> icons.json
+          echo -n '    }' >> icons.json
 
+          # 添加其他图标
           for file in img/*.png; do
             name=$(basename "$file" .png)
-            url="https://raw.githubusercontent.com/${{ github.repository }}/main/$file"
 
-            if [ "$first" = true ]; then
-              first=false
-            else
-              echo ',' >> icons.json
+            # 跳过 ikun.png
+            if [ "$name" = "ikun" ]; then
+              continue
             fi
 
-            echo "    {" >> icons.json
+            url="https://raw.githubusercontent.com/${{ github.repository }}/main/$file"
+
+            echo ',' >> icons.json
+            echo '    {' >> icons.json
             echo "      \"name\": \"$name\"," >> icons.json
             echo "      \"url\": \"$url\"" >> icons.json
-            echo -n "    }" >> icons.json
+            echo -n '    }' >> icons.json
           done
 
           echo '' >> icons.json
