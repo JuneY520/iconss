@@ -3,10 +3,6 @@
   "description": "JuneY520私人图标订阅",
   "icons": [
     {
-      "name": "108x108bb",
-      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/108x108bb.png"
-    },
-    {
       "name": "PingMe",
       "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/PingMe.png"
     },
