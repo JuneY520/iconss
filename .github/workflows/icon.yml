@@ -21,7 +21,7 @@ jobs:
         run: |
           echo '{' > icons.json
           echo '  "name": "JuneY520图标库",' >> icons.json
-          echo '  "description": "JuneY520私人图标订阅",' >> icons.json
+          echo '  "description": "JuneY520图标订阅",' >> icons.json
           echo '  "icons": [' >> icons.json
 
           first=true
