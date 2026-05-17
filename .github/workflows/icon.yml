@@ -1,0 +1,40 @@
+name: Icon
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  icons:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate icons.json
+        run: |
+          echo "{" > icons.json
+          first=true
+          for file in img/*.png; do
+            name=$(basename "$file" .png)
+            url="https://raw.githubusercontent.com/${{ github.repository }}/main/$file"
+
+            if [ "$first" = true ]; then
+              first=false
+            else
+              echo "," >> icons.json
+            fi
+
+            echo "\"$name\":\"$url\"" >> icons.json
+          done
+          echo "}" >> icons.json
+
+      - name: Commit
+        run: |
+          git config --global user.name github-actions
+          git config --global user.email github-actions@github.com
+          git add icons.json
+          git commit -m "update icons" || echo "No changes"
+          git push
