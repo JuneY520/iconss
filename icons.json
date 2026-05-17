@@ -1,16 +1,7 @@
 {
-  "name": "fmz200の图标库",
-  "description": "收集一些自己常用的图标，尺寸为108px或144px，数量约1590个，更新日期：2025-10-12 15:43:00",
-  "icons": [
-    {
-      "name": "fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/fmz200-01.png"
-    },
-    {
-      "name": "fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/fmz200-02.png"
-    },
-    {
-      "name": "fmz200",
-      "url": "https://raw.githubusercontent.com/fmz200/wool_scripts/main/icons/author/fmz200-03.png"
-    },
+"108x108bb":"https://raw.githubusercontent.com/JuneY520/icon/main/img/108x108bb.png"
+,
+"PingMe":"https://raw.githubusercontent.com/JuneY520/icon/main/img/PingMe.png"
+,
+"ikun":"https://raw.githubusercontent.com/JuneY520/icon/main/img/ikun.png"
+}
