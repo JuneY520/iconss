@@ -3,16 +3,16 @@
   "description": "JuneY520图标订阅",
   "icons": [
     {
+      "name": "ikun",
+      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/ikun.png"
+    },
+    {
       "name": "Wetalk",
       "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/Wetalk.png"
     },
     {
       "name": "duleosi",
       "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/duleosi.png"
-    },
-    {
-      "name": "ikun",
-      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/ikun.png"
     }
   ]
 }
