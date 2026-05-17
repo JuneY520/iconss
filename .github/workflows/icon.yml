@@ -1,19 +1,57 @@
-- name: Generate icons.json
-  run: |
-    echo "[" > icons.json
-    first=true
+name: Icon
 
-    for file in img/*.png; do
-      name=$(basename "$file" .png)
-      url="https://raw.githubusercontent.com/${{ github.repository }}/main/$file"
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
 
-      if [ "$first" = true ]; then
-        first=false
-      else
-        echo "," >> icons.json
-      fi
+permissions:
+  contents: write
 
-      echo "{\"name\":\"$name\",\"icon\":\"$url\"}" >> icons.json
-    done
+jobs:
+  build:
+    runs-on: ubuntu-latest
 
-    echo "]" >> icons.json
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Generate icons.json
+        run: |
+          echo '{' > icons.json
+          echo '  "name": "JuneY520图标库",' >> icons.json
+          echo '  "description": "JuneY520私人图标订阅",' >> icons.json
+          echo '  "icons": [' >> icons.json
+
+          first=true
+
+          for file in img/*.png; do
+            name=$(basename "$file" .png)
+            url="https://raw.githubusercontent.com/${{ github.repository }}/main/$file"
+
+            if [ "$first" = true ]; then
+              first=false
+            else
+              echo ',' >> icons.json
+            fi
+
+            echo "    {" >> icons.json
+            echo "      \"name\": \"$name\"," >> icons.json
+            echo "      \"url\": \"$url\"" >> icons.json
+            echo -n "    }" >> icons.json
+          done
+
+          echo '' >> icons.json
+          echo '  ]' >> icons.json
+          echo '}' >> icons.json
+
+      - name: Commit icons.json
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+
+          git add icons.json
+          git commit -m "Update icons.json" || echo "No changes"
+
+          git push
