@@ -4,71 +4,75 @@
   "icons": [
     {
       "name": "ikun",
-      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/ikun.png"
+      "url": "https://raw.githubusercontent.com/JuneY520/icons/main/img/ikun.png"
     },
     {
       "name": "PingMe",
-      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/PingMe.png"
+      "url": "https://raw.githubusercontent.com/JuneY520/icons/main/img/PingMe.png"
     },
     {
       "name": "Wetalk",
-      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/Wetalk.png"
+      "url": "https://raw.githubusercontent.com/JuneY520/icons/main/img/Wetalk.png"
     },
     {
       "name": "bdyy",
-      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/bdyy.png"
+      "url": "https://raw.githubusercontent.com/JuneY520/icons/main/img/bdyy.png"
     },
     {
       "name": "cloudflare",
-      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/cloudflare.png"
+      "url": "https://raw.githubusercontent.com/JuneY520/icons/main/img/cloudflare.png"
     },
     {
       "name": "dingjijichang",
-      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/dingjijichang.png"
+      "url": "https://raw.githubusercontent.com/JuneY520/icons/main/img/dingjijichang.png"
     },
     {
       "name": "duleosi",
-      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/duleosi.png"
+      "url": "https://raw.githubusercontent.com/JuneY520/icons/main/img/duleosi.png"
+    },
+    {
+      "name": "huazhuhui",
+      "url": "https://raw.githubusercontent.com/JuneY520/icons/main/img/huazhuhui.png"
     },
     {
       "name": "juziyinshi",
-      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/juziyinshi.png"
+      "url": "https://raw.githubusercontent.com/JuneY520/icons/main/img/juziyinshi.png"
     },
     {
       "name": "liangxinyun",
-      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/liangxinyun.png"
+      "url": "https://raw.githubusercontent.com/JuneY520/icons/main/img/liangxinyun.png"
     },
     {
       "name": "tejiajichang",
-      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/tejiajichang.png"
+      "url": "https://raw.githubusercontent.com/JuneY520/icons/main/img/tejiajichang.png"
     },
     {
       "name": "tg",
-      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/tg.png"
+      "url": "https://raw.githubusercontent.com/JuneY520/icons/main/img/tg.png"
     },
     {
       "name": "tpyz",
-      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/tpyz.png"
+      "url": "https://raw.githubusercontent.com/JuneY520/icons/main/img/tpyz.png"
     },
     {
       "name": "tuhu",
-      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/tuhu.png"
+      "url": "https://raw.githubusercontent.com/JuneY520/icons/main/img/tuhu.png"
     },
     {
       "name": "xx",
-      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/xx.png"
+      "url": "https://raw.githubusercontent.com/JuneY520/icons/main/img/xx.png"
     },
     {
       "name": "yidianwanxiang",
-      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/yidianwanxiang.png"
+      "url": "https://raw.githubusercontent.com/JuneY520/icons/main/img/yidianwanxiang.png"
     },
     {
       "name": "ytc",
-      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/ytc.png"
+      "url": "https://raw.githubusercontent.com/JuneY520/icons/main/img/ytc.png"
     },
     {
       "name": "zglt",
-      "url": "https://raw.githubusercontent.com/JuneY520/icon/main/img/zglt.png"
+      "url": "https://raw.githubusercontent.com/JuneY520/icons/main/img/zglt.png"
     }
   ]
 }
