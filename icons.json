@@ -35,10 +35,6 @@
       "url": "https://raw.githubusercontent.com/JuneY520/iconss/main/img/duleosi.png"
     },
     {
-      "name": "erke",
-      "url": "https://raw.githubusercontent.com/JuneY520/iconss/main/img/erke.png"
-    },
-    {
       "name": "huazhuhui",
       "url": "https://raw.githubusercontent.com/JuneY520/iconss/main/img/huazhuhui.png"
     },
@@ -85,6 +81,10 @@
     {
       "name": "zglt",
       "url": "https://raw.githubusercontent.com/JuneY520/iconss/main/img/zglt.png"
+    },
+    {
+      "name": "erke",
+      "url": "https://raw.githubusercontent.com/JuneY520/iconss/main/img/erke.png"
     }
   ]
 }
